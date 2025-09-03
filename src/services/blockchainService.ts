@@ -171,7 +171,7 @@ export class BlockchainService {
       this.provider = new ethers.JsonRpcProvider(this.networkConfig.rpcUrl);
 
       // Create wallet (in production, use secure key management)
-      const privateKey = process.env.VITE_BLOCKCHAIN_PRIVATE_KEY || 
+      const privateKey = import.meta.env.VITE_BLOCKCHAIN_PRIVATE_KEY || 
         '0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80';
       
       this.wallet = new ethers.Wallet(privateKey, this.provider);

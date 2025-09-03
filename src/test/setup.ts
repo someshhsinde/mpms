@@ -96,9 +96,14 @@ const consoleMock = {
 global.console = consoleMock;
 
 // Mock environment variables
-process.env.VITE_API_URL = 'http://localhost:3000';
-process.env.VITE_WS_URL = 'ws://localhost:3000';
-process.env.NODE_ENV = 'test';
+Object.defineProperty(import.meta, 'env', {
+  value: {
+    VITE_API_URL: 'http://localhost:3000',
+    VITE_WS_URL: 'ws://localhost:3000',
+    DEV: false,
+    MODE: 'test'
+  }
+});
 
 // WebSocket mock
 class WebSocketMock {

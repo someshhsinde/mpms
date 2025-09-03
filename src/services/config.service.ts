@@ -108,7 +108,7 @@ class ConfigService {
     }
 
     // Check environment variables
-    const env = import.meta.env.VITE_ENVIRONMENT || process.env.NODE_ENV;
+    const env = import.meta.env.VITE_ENVIRONMENT || 'development';
     
     switch (env) {
       case 'development':

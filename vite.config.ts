@@ -5,6 +5,10 @@ import path from 'path';
 
 export default defineConfig({
   plugins: [react()],
+  define: {
+    // Polyfill Node.js globals for browser compatibility
+    global: 'globalThis',
+  },
   server: {
     port: 5173,
     host: true,

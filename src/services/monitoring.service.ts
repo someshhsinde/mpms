@@ -204,7 +204,7 @@ class MonitoringService {
     this.logs.push(entry);
 
     // Console output in development
-    if (process.env.NODE_ENV === 'development') {
+    if (import.meta.env.DEV) {
       const consoleMethod = this.getConsoleMethod(level);
       console[consoleMethod](`[${level.toUpperCase()}]`, message, details || '');
     }

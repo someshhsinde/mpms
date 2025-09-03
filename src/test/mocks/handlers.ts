@@ -6,7 +6,7 @@
 import { rest } from 'msw';
 import { faker } from '@faker-js/faker';
 
-const API_URL = process.env.VITE_API_URL || 'http://localhost:3000';
+const API_URL = 'http://localhost:3000';
 
 // Helper to create mock data
 const createMockUser = () => ({

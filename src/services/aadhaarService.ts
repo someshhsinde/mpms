@@ -4,13 +4,13 @@ import { z } from 'zod';
 
 // Aadhaar API Configuration
 const AADHAAR_API_CONFIG = {
-  baseURL: process.env.VITE_AADHAAR_API_URL || 'https://api.uidai.gov.in',
-  authURL: process.env.VITE_AADHAAR_AUTH_URL || 'https://auth.uidai.gov.in',
-  kycURL: process.env.VITE_AADHAAR_KYC_URL || 'https://kyc.uidai.gov.in',
-  licenseKey: process.env.VITE_AADHAAR_LICENSE_KEY || '',
-  encryptionKey: process.env.VITE_AADHAAR_ENCRYPTION_KEY || '',
-  subAuaCode: process.env.VITE_AADHAAR_SUB_AUA_CODE || '',
-  auaCode: process.env.VITE_AADHAAR_AUA_CODE || '',
+  baseURL: import.meta.env.VITE_AADHAAR_API_URL || 'https://api.uidai.gov.in',
+  authURL: import.meta.env.VITE_AADHAAR_AUTH_URL || 'https://auth.uidai.gov.in',
+  kycURL: import.meta.env.VITE_AADHAAR_KYC_URL || 'https://kyc.uidai.gov.in',
+  licenseKey: import.meta.env.VITE_AADHAAR_LICENSE_KEY || '',
+  encryptionKey: import.meta.env.VITE_AADHAAR_ENCRYPTION_KEY || '',
+  subAuaCode: import.meta.env.VITE_AADHAAR_SUB_AUA_CODE || '',
+  auaCode: import.meta.env.VITE_AADHAAR_AUA_CODE || '',
 };
 
 // Types and Interfaces

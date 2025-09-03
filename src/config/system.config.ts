@@ -8,15 +8,15 @@ export const SystemConfig = {
   app: {
     name: 'AI-Enhanced Security Management System',
     version: '2.0.0',
-    environment: process.env.NODE_ENV || 'development',
-    apiUrl: process.env.VITE_API_URL || 'http://localhost:3000/api',
-    wsUrl: process.env.VITE_WS_URL || 'ws://localhost:3000',
+    environment: 'development',
+    apiUrl: import.meta.env.VITE_API_URL || 'http://localhost:3000/api',
+    wsUrl: import.meta.env.VITE_WS_URL || 'ws://localhost:3000',
   },
 
   // Supabase Configuration
   supabase: {
-    url: process.env.VITE_SUPABASE_URL || 'https://canhuixyxsqgsqykzwys.supabase.co',
-    anonKey: process.env.VITE_SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNhbmh1aXh5eHNxZ3NxeWt6d3lzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTY1NjUxNzAsImV4cCI6MjA3MjE0MTE3MH0.4VmZVjPBKirg6GvwKRGTxZDbbNgzVEZf6HbLGp9UEUs',
+    url: import.meta.env.VITE_SUPABASE_URL || 'https://canhuixyxsqgsqykzwys.supabase.co',
+    anonKey: import.meta.env.VITE_SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNhbmh1aXh5eXNxZ3NxeWt6d3lzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTY1NjUxNzAsImV4cCI6MjA3MjE0MTE3MH0.4VmZVjPBKirg6GvwKRGTxZDbbNgzVEZf6HbLGp9UEUs',
   },
 
   // Security Settings
@@ -46,7 +46,7 @@ export const SystemConfig = {
   // AI Configuration
   ai: {
     enableAI: true,
-    modelEndpoint: process.env.VITE_AI_ENDPOINT || '/api/ai',
+    modelEndpoint: import.meta.env.VITE_AI_ENDPOINT || '/api/ai',
     maxTokens: 2000,
     temperature: 0.7,
     behaviorDetection: {
@@ -182,15 +182,15 @@ export const SystemConfig = {
   integrations: {
     aadhaar: {
       enabled: true,
-      endpoint: process.env.VITE_AADHAAR_API || '/api/aadhaar',
+      endpoint: import.meta.env.VITE_AADHAAR_API || '/api/aadhaar',
     },
     police: {
       enabled: true,
-      endpoint: process.env.VITE_POLICE_API || '/api/police',
+      endpoint: import.meta.env.VITE_POLICE_API || '/api/police',
     },
     court: {
       enabled: true,
-      endpoint: process.env.VITE_COURT_API || '/api/court',
+      endpoint: import.meta.env.VITE_COURT_API || '/api/court',
     },
   },
 };

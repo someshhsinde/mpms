@@ -150,7 +150,7 @@ export class SecurityService {
   // Initialize master key
   private initializeMasterKey(): void {
     // In production, retrieve from secure storage or HSM
-    const envKey = process.env.VITE_MASTER_KEY;
+    const envKey = import.meta.env.VITE_MASTER_KEY;
     
     if (envKey) {
       this.masterKey = envKey;
