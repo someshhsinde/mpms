@@ -1,0 +1,28 @@
+{
+  "name": "prison-management-websocket-server",
+  "version": "1.0.0",
+  "description": "WebSocket server for real-time incident monitoring",
+  "main": "websocket-server.ts",
+  "type": "module",
+  "scripts": {
+    "start": "node --loader ts-node/esm websocket-server.ts",
+    "dev": "nodemon --exec node --loader ts-node/esm websocket-server.ts",
+    "build": "tsc",
+    "prod": "node dist/websocket-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.6.1",
+    "cors": "^2.8.5",
+    "@tensorflow/tfjs-node": "^4.17.0",
+    "dotenv": "^16.4.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^20.11.17",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "nodemon": "^3.0.3"
+  }
+}
